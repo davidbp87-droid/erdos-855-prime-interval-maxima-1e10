@@ -1,5 +1,8 @@
 # Erdős #855 — exact prime-interval maxima for four widths, x ≤ 10¹⁰
 
+> **Correction / citation update (2026-12-26).** eb272w already gave the same maxima up to 10^11 hours earlier (submission yj2iz4). This package is an independent confirmation; any novelty/extension wording below is withdrawn. This correction supersedes any contrary novelty, priority, sharpness or wording claim anywhere below in this package. Signed: David Balsa <davidbp87@gmail.com>. Consent to publish: yes. AI disclosure: prepared with Muse Spark 1.3; David Balsa did not personally check this work. No peer review. Finite partial result only — not a complete solution and not prize-eligible.
+
+
 Finite partial result only. Erdős problem #855 (second
 Hardy–Littlewood conjecture: π(x+y) ≤ π(x)+π(y) for large x, y)
 remains open — Hensley–Richards showed it is incompatible with the
@@ -45,8 +48,8 @@ Declared honestly: this problem is not untouched by anyone.
   the explicit admissible 447-set in width 3159 (π(3159) = 446) and
   exact maxima for six widths over y ≤ x ≤ 10⁸. Its four rows
   overlapping this package are reproduced exactly (including argmax
-  and last prime); the new content is the extension of the exact
-  maxima to x ≤ 10¹⁰ (100×), not located in the sources searched.
+  and last prime); the content is an independent confirmation of the exact (eb272w, hours earlier, to 10^11; see correction)
+  maxima to x ≤ 10¹⁰, confirming eb272w (same maxima to 10^11, hours earlier).
 - Axler (arXiv:1909.12625) reports computer verification of the
   inequality itself for x+y ≤ 3.97·10¹⁰ — a larger range for the
   inequality, but not exact maxima per width; no record over Axler
